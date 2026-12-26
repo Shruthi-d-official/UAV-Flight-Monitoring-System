@@ -1,0 +1,121 @@
+lap_id,lap_status,gps_file,gps_rows,gps_schema,telemetry_file,telemetry_rows,telemetry_schema,raw_log_file,raw_log_exists,notes
+001,matched,Lap001_gps.csv,2323.0,gps,Lap001.csv,27339.0,telemetry,LOG00001.TXT,True,GPS and telemetry files were matched by Lap identifier.
+002,matched,Lap002_gps.csv,2352.0,gps,Lap002.csv,27616.0,telemetry,LOG00002.TXT,True,GPS and telemetry files were matched by Lap identifier.
+003,matched,Lap003_gps.csv,2482.0,gps,Lap003.csv,29365.0,telemetry,LOG00003.TXT,True,GPS and telemetry files were matched by Lap identifier.
+004,matched,Lap004_gps.csv,2370.0,gps,Lap004.csv,27795.0,telemetry,LOG00004.TXT,True,GPS and telemetry files were matched by Lap identifier.
+005,matched,Lap005_gps.csv,2513.0,gps,Lap005.csv,29484.0,telemetry,LOG00005.TXT,True,GPS and telemetry files were matched by Lap identifier.
+006,matched,Lap006_gps.csv,2659.0,gps,Lap006.csv,31442.0,telemetry,LOG00006.TXT,True,GPS and telemetry files were matched by Lap identifier.
+007,matched,Lap007_gps.csv,2756.0,gps,Lap007.csv,32343.0,telemetry,LOG00007.TXT,True,GPS and telemetry files were matched by Lap identifier.
+008,matched,Lap008_gps.csv,2822.0,gps,Lap008.csv,33097.0,telemetry,LOG00008.TXT,False,GPS and telemetry files were matched by Lap identifier.
+009,matched,Lap009_gps.csv,2680.0,gps,Lap009.csv,31424.0,telemetry,LOG00009.TXT,True,GPS and telemetry files were matched by Lap identifier.
+010,matched,Lap010_gps.csv,2654.0,gps,Lap010.csv,31112.0,telemetry,LOG00010.TXT,True,GPS and telemetry files were matched by Lap identifier.
+011,matched,Lap011_gps.csv,2484.0,gps,Lap011.csv,29170.0,telemetry,LOG00011.TXT,False,GPS and telemetry files were matched by Lap identifier.
+012,matched,Lap012_gps.csv,2584.0,gps,Lap012.csv,30329.0,telemetry,LOG00012.TXT,True,GPS and telemetry files were matched by Lap identifier.
+013,matched,Lap013_gps.csv,2596.0,gps,Lap013.csv,30453.0,telemetry,LOG00013.TXT,False,GPS and telemetry files were matched by Lap identifier.
+014,matched,Lap014_gps.csv,2621.0,gps,Lap014.csv,30753.0,telemetry,LOG00014.TXT,False,GPS and telemetry files were matched by Lap identifier.
+015,matched,Lap015_gps.csv,2525.0,gps,Lap015.csv,29614.0,telemetry,LOG00015.TXT,False,GPS and telemetry files were matched by Lap identifier.
+016,matched,Lap016_gps.csv,2402.0,gps,Lap016.csv,28193.0,telemetry,LOG00016.TXT,False,GPS and telemetry files were matched by Lap identifier.
+017,matched,Lap017_gps.csv,2467.0,gps,Lap017.csv,28951.0,telemetry,LOG00017.TXT,False,GPS and telemetry files were matched by Lap identifier.
+018,matched,Lap018_gps.csv,2412.0,gps,Lap018.csv,28281.0,telemetry,LOG00018.TXT,False,GPS and telemetry files were matched by Lap identifier.
+019,matched,Lap019_gps.csv,2488.0,gps,Lap019.csv,29172.0,telemetry,LOG00019.TXT,False,GPS and telemetry files were matched by Lap identifier.
+020,matched,Lap020_gps.csv,2751.0,gps,Lap020.csv,32258.0,telemetry,LOG00020.TXT,False,GPS and telemetry files were matched by Lap identifier.
+021,matched,Lap021_gps.csv,2432.0,gps,Lap021.csv,28522.0,telemetry,LOG00021.TXT,False,GPS and telemetry files were matched by Lap identifier.
+022,matched,Lap022_gps.csv,2330.0,gps,Lap022.csv,27514.0,telemetry,LOG00022.TXT,False,GPS and telemetry files were matched by Lap identifier.
+023,matched,Lap023_gps.csv,2124.0,gps,Lap023.csv,24917.0,telemetry,LOG00023.TXT,False,GPS and telemetry files were matched by Lap identifier.
+024,matched,Lap024_gps.csv,2288.0,gps,Lap024.csv,26812.0,telemetry,LOG00024.TXT,False,GPS and telemetry files were matched by Lap identifier.
+025,matched,Lap025_gps.csv,2458.0,gps,Lap025.csv,28817.0,telemetry,LOG00025.TXT,False,GPS and telemetry files were matched by Lap identifier.
+026,matched,Lap026_gps.csv,2430.0,gps,Lap026.csv,28504.0,telemetry,LOG00026.TXT,False,GPS and telemetry files were matched by Lap identifier.
+027,matched,Lap027_gps.csv,2615.0,gps,Lap027.csv,30841.0,telemetry,LOG00027.TXT,False,GPS and telemetry files were matched by Lap identifier.
+028,matched,Lap028_gps.csv,2505.0,gps,Lap028.csv,29574.0,telemetry,LOG00028.TXT,False,GPS and telemetry files were matched by Lap identifier.
+029,matched,Lap029_gps.csv,2576.0,gps,Lap029.csv,30199.0,telemetry,LOG00029.TXT,False,GPS and telemetry files were matched by Lap identifier.
+030,matched,Lap030_gps.csv,2811.0,gps,Lap030.csv,32981.0,telemetry,LOG00030.TXT,False,GPS and telemetry files were matched by Lap identifier.
+031,matched,Lap031_gps.csv,2687.0,gps,Lap031.csv,31797.0,telemetry,LOG00031.TXT,False,GPS and telemetry files were matched by Lap identifier.
+032,matched,Lap032_gps.csv,2718.0,gps,Lap032.csv,31888.0,telemetry,LOG00032.TXT,False,GPS and telemetry files were matched by Lap identifier.
+033,matched_with_empty_gps,Lap033_gps.csv,0.0,header_only,Lap033.csv,23016.0,telemetry,LOG00033.TXT,False,GPS file contains only the header and zero data rows; telemetry exists.
+034,matched_with_empty_gps,Lap034_gps.csv,0.0,header_only,Lap034.csv,23402.0,telemetry,LOG00034.TXT,False,GPS file contains only the header and zero data rows; telemetry exists.
+035,matched_with_empty_gps,Lap035_gps.csv,0.0,header_only,Lap035.csv,22908.0,telemetry,LOG00035.TXT,False,GPS file contains only the header and zero data rows; telemetry exists.
+036,matched_with_empty_gps,Lap036_gps.csv,0.0,header_only,Lap036.csv,23569.0,telemetry,LOG00036.TXT,False,GPS file contains only the header and zero data rows; telemetry exists.
+037,matched_with_empty_gps,Lap037_gps.csv,0.0,header_only,Lap037.csv,23144.0,telemetry,LOG00037.TXT,False,GPS file contains only the header and zero data rows; telemetry exists.
+038,matched_with_empty_gps,Lap038_gps.csv,0.0,header_only,Lap038.csv,24764.0,telemetry,LOG00038.TXT,False,GPS file contains only the header and zero data rows; telemetry exists.
+039,matched_with_empty_gps,Lap039_gps.csv,0.0,header_only,Lap039.csv,22773.0,telemetry,LOG00039.TXT,False,GPS file contains only the header and zero data rows; telemetry exists.
+040,matched_with_empty_gps,Lap040_gps.csv,0.0,header_only,Lap040.csv,23673.0,telemetry,LOG00040.TXT,False,GPS file contains only the header and zero data rows; telemetry exists.
+041,matched,Lap041_gps.csv,2219.0,gps,Lap041.csv,26153.0,telemetry,LOG00041.TXT,False,GPS and telemetry files were matched by Lap identifier.
+042,matched,Lap042_gps.csv,2328.0,gps,Lap042.csv,27296.0,telemetry,LOG00042.TXT,False,GPS and telemetry files were matched by Lap identifier.
+043,matched,Lap043_gps.csv,2277.0,gps,Lap043.csv,26713.0,telemetry,LOG00043.TXT,False,GPS and telemetry files were matched by Lap identifier.
+044,matched,Lap044_gps.csv,2419.0,gps,Lap044.csv,28359.0,telemetry,LOG00044.TXT,False,GPS and telemetry files were matched by Lap identifier.
+045,matched,Lap045_gps.csv,2515.0,gps,Lap045.csv,29500.0,telemetry,LOG00045.TXT,False,GPS and telemetry files were matched by Lap identifier.
+046,matched,Lap046_gps.csv,2475.0,gps,Lap046.csv,29024.0,telemetry,LOG00046.TXT,False,GPS and telemetry files were matched by Lap identifier.
+047,matched,Lap047_gps.csv,2592.0,gps,Lap047.csv,30424.0,telemetry,LOG00047.TXT,False,GPS and telemetry files were matched by Lap identifier.
+048,matched,Lap048_gps.csv,2241.0,gps,Lap048.csv,26467.0,telemetry,LOG00048.TXT,False,GPS and telemetry files were matched by Lap identifier.
+049,matched,Lap049_gps.csv,2326.0,gps,Lap049.csv,27278.0,telemetry,LOG00049.TXT,False,GPS and telemetry files were matched by Lap identifier.
+050,matched,Lap050_gps.csv,2413.0,gps,Lap050.csv,28300.0,telemetry,LOG00050.TXT,False,GPS and telemetry files were matched by Lap identifier.
+051,matched,Lap051_gps.csv,2379.0,gps,Lap051.csv,27918.0,telemetry,LOG00051.TXT,False,GPS and telemetry files were matched by Lap identifier.
+052,matched,Lap052_gps.csv,2465.0,gps,Lap052.csv,28890.0,telemetry,LOG00052.TXT,True,GPS and telemetry files were matched by Lap identifier.
+053,matched,Lap053_gps.csv,1133.0,gps,Lap053.csv,19433.0,telemetry,LOG00053.TXT,False,GPS and telemetry files were matched by Lap identifier.
+054,matched,Lap054_gps.csv,1142.0,gps,Lap054.csv,20190.0,telemetry,LOG00054.TXT,True,GPS and telemetry files were matched by Lap identifier.
+055,matched,Lap055_gps.csv,1023.0,gps,Lap055.csv,19927.0,telemetry,LOG00055.TXT,True,GPS and telemetry files were matched by Lap identifier.
+056,matched,Lap056_gps.csv,1217.0,gps,Lap056.csv,20499.0,telemetry,LOG00056.TXT,True,GPS and telemetry files were matched by Lap identifier.
+057,matched,Lap057_gps.csv,1116.0,gps,Lap057.csv,21015.0,telemetry,LOG00057.TXT,True,GPS and telemetry files were matched by Lap identifier.
+058,matched,Lap058_gps.csv,2267.0,gps,Lap058.csv,26589.0,telemetry,LOG00058.TXT,True,GPS and telemetry files were matched by Lap identifier.
+059,matched,Lap059_gps.csv,2310.0,gps,Lap059.csv,27103.0,telemetry,LOG00059.TXT,False,GPS and telemetry files were matched by Lap identifier.
+060,matched,Lap060_gps.csv,2357.0,gps,Lap060.csv,27654.0,telemetry,LOG00060.TXT,False,GPS and telemetry files were matched by Lap identifier.
+061,matched,Lap061_gps.csv,2368.0,gps,Lap061.csv,27776.0,telemetry,LOG00061.TXT,False,GPS and telemetry files were matched by Lap identifier.
+062,matched,Lap062_gps.csv,2275.0,gps,Lap062.csv,26692.0,telemetry,LOG00062.TXT,False,GPS and telemetry files were matched by Lap identifier.
+063,matched,Lap063_gps.csv,2229.0,gps,Lap063.csv,26283.0,telemetry,LOG00063.TXT,True,GPS and telemetry files were matched by Lap identifier.
+064,matched,Lap064_gps.csv,2321.0,gps,Lap064.csv,27213.0,telemetry,LOG00064.TXT,True,GPS and telemetry files were matched by Lap identifier.
+065,matched,Lap065_gps.csv,2400.0,gps,Lap065.csv,28155.0,telemetry,LOG00065.TXT,True,GPS and telemetry files were matched by Lap identifier.
+066,matched,Lap066_gps.csv,2498.0,gps,Lap066.csv,29303.0,telemetry,LOG00066.TXT,False,GPS and telemetry files were matched by Lap identifier.
+067,matched,Lap067_gps.csv,2393.0,gps,Lap067.csv,28084.0,telemetry,LOG00067.TXT,False,GPS and telemetry files were matched by Lap identifier.
+068,matched_with_misplaced_telemetry_file,Lap068_gps.csv,5.0,gps,Lap068.csv,59.0,telemetry,LOG00068.TXT,False,Lap068.csv is in the GPS directory but has telemetry columns; Lap068_gps.csv has GPS columns.
+069,matched,Lap069_gps.csv,2388.0,gps,Lap069.csv,27997.0,telemetry,LOG00069.TXT,False,GPS and telemetry files were matched by Lap identifier.
+070,matched,Lap070_gps.csv,2538.0,gps,Lap070.csv,29766.0,telemetry,LOG00070.TXT,False,GPS and telemetry files were matched by Lap identifier.
+071,matched,Lap071_gps.csv,2479.0,gps,Lap071.csv,29083.0,telemetry,LOG00071.TXT,False,GPS and telemetry files were matched by Lap identifier.
+072,matched,Lap072_gps.csv,2321.0,gps,Lap072.csv,27412.0,telemetry,LOG00072.TXT,False,GPS and telemetry files were matched by Lap identifier.
+073,matched,Lap073_gps.csv,2342.0,gps,Lap073.csv,27483.0,telemetry,LOG00073.TXT,False,GPS and telemetry files were matched by Lap identifier.
+074,matched,Lap074_gps.csv,2395.0,gps,Lap074.csv,28090.0,telemetry,LOG00074.TXT,False,GPS and telemetry files were matched by Lap identifier.
+075,matched,Lap075_gps.csv,2462.0,gps,Lap075.csv,28857.0,telemetry,LOG00075.TXT,False,GPS and telemetry files were matched by Lap identifier.
+076,matched,Lap076_gps.csv,2482.0,gps,Lap076.csv,29099.0,telemetry,LOG00076.TXT,False,GPS and telemetry files were matched by Lap identifier.
+077,matched,Lap077_gps.csv,2373.0,gps,Lap077.csv,27850.0,telemetry,LOG00077.TXT,False,GPS and telemetry files were matched by Lap identifier.
+078,matched,Lap078_gps.csv,2423.0,gps,Lap078.csv,28415.0,telemetry,LOG00078.TXT,False,GPS and telemetry files were matched by Lap identifier.
+079,matched,Lap079_gps.csv,2594.0,gps,Lap079.csv,30425.0,telemetry,LOG00079.TXT,False,GPS and telemetry files were matched by Lap identifier.
+080,matched,Lap080_gps.csv,2642.0,gps,Lap080.csv,30980.0,telemetry,LOG00080.TXT,False,GPS and telemetry files were matched by Lap identifier.
+081,matched,Lap081_gps.csv,2843.0,gps,Lap081.csv,33368.0,telemetry,LOG00081.TXT,False,GPS and telemetry files were matched by Lap identifier.
+082,matched,Lap082_gps.csv,2462.0,gps,Lap082.csv,28971.0,telemetry,LOG00082.TXT,False,GPS and telemetry files were matched by Lap identifier.
+083,matched,Lap083_gps.csv,2477.0,gps,Lap083.csv,29075.0,telemetry,LOG00083.TXT,False,GPS and telemetry files were matched by Lap identifier.
+084,matched,Lap084_gps.csv,2497.0,gps,Lap084.csv,29279.0,telemetry,LOG00084.TXT,False,GPS and telemetry files were matched by Lap identifier.
+085,matched,Lap085_gps.csv,2462.0,gps,Lap085.csv,28859.0,telemetry,LOG00085.TXT,False,GPS and telemetry files were matched by Lap identifier.
+086,matched,Lap086_gps.csv,2626.0,gps,Lap086.csv,30808.0,telemetry,LOG00086.TXT,False,GPS and telemetry files were matched by Lap identifier.
+087,matched,Lap087_gps.csv,2358.0,gps,Lap087.csv,27773.0,telemetry,LOG00087.TXT,False,GPS and telemetry files were matched by Lap identifier.
+088,matched,Lap088_gps.csv,2397.0,gps,Lap088.csv,28108.0,telemetry,LOG00088.TXT,False,GPS and telemetry files were matched by Lap identifier.
+089,matched,Lap089_gps.csv,2445.0,gps,Lap089.csv,28675.0,telemetry,LOG00089.TXT,False,GPS and telemetry files were matched by Lap identifier.
+090,matched,Lap090_gps.csv,2326.0,gps,Lap090.csv,27270.0,telemetry,LOG00090.TXT,False,GPS and telemetry files were matched by Lap identifier.
+091,matched,Lap091_gps.csv,2464.0,gps,Lap091.csv,28894.0,telemetry,LOG00091.TXT,False,GPS and telemetry files were matched by Lap identifier.
+092,matched,Lap092_gps.csv,2155.0,gps,Lap092.csv,25284.0,telemetry,LOG00092.TXT,False,GPS and telemetry files were matched by Lap identifier.
+093,matched,Lap093_gps.csv,2065.0,gps,Lap093.csv,24197.0,telemetry,LOG00093.TXT,False,GPS and telemetry files were matched by Lap identifier.
+094,matched,Lap094_gps.csv,2149.0,gps,Lap094.csv,25180.0,telemetry,LOG00094.TXT,False,GPS and telemetry files were matched by Lap identifier.
+095,matched,Lap095_gps.csv,2241.0,gps,Lap095.csv,26284.0,telemetry,LOG00095.TXT,False,GPS and telemetry files were matched by Lap identifier.
+096,matched,Lap096_gps.csv,2268.0,gps,Lap096.csv,26569.0,telemetry,LOG00096.TXT,False,GPS and telemetry files were matched by Lap identifier.
+097,matched,Lap097_gps.csv,2368.0,gps,Lap097.csv,27923.0,telemetry,LOG00097.TXT,False,GPS and telemetry files were matched by Lap identifier.
+098,matched,Lap098_gps.csv,2201.0,gps,Lap098.csv,25927.0,telemetry,LOG00098.TXT,False,GPS and telemetry files were matched by Lap identifier.
+099,matched,Lap099_gps.csv,2344.0,gps,Lap099.csv,27715.0,telemetry,LOG00099.TXT,False,GPS and telemetry files were matched by Lap identifier.
+100,matched,Lap100_gps.csv,2597.0,gps,Lap100.csv,30467.0,telemetry,LOG00100.TXT,False,GPS and telemetry files were matched by Lap identifier.
+101,matched,Lap101_gps.csv,2696.0,gps,Lap101.csv,31624.0,telemetry,LOG00101.TXT,True,GPS and telemetry files were matched by Lap identifier.
+102,matched,Lap102_gps.csv,2716.0,gps,Lap102.csv,31849.0,telemetry,LOG00102.TXT,True,GPS and telemetry files were matched by Lap identifier.
+103,matched,Lap103_gps.csv,2744.0,gps,Lap103.csv,32177.0,telemetry,LOG00103.TXT,True,GPS and telemetry files were matched by Lap identifier.
+104,matched,Lap104_gps.csv,2719.0,gps,Lap104.csv,31884.0,telemetry,LOG00104.TXT,False,GPS and telemetry files were matched by Lap identifier.
+105,matched,Lap105_gps.csv,2335.0,gps,Lap105.csv,27556.0,telemetry,LOG00105.TXT,True,GPS and telemetry files were matched by Lap identifier.
+106,matched,Lap106_gps.csv,2406.0,gps,Lap106.csv,28220.0,telemetry,LOG00106.TXT,True,GPS and telemetry files were matched by Lap identifier.
+107,matched,Lap107_gps.csv,2366.0,gps,Lap107.csv,27751.0,telemetry,LOG00107.TXT,True,GPS and telemetry files were matched by Lap identifier.
+108,matched,Lap108_gps.csv,2303.0,gps,Lap108.csv,26994.0,telemetry,LOG00108.TXT,True,GPS and telemetry files were matched by Lap identifier.
+109,matched,Lap109_gps.csv,2514.0,gps,Lap109.csv,29478.0,telemetry,LOG00109.TXT,False,GPS and telemetry files were matched by Lap identifier.
+110,matched,Lap110_gps.csv,2543.0,gps,Lap110.csv,29815.0,telemetry,LOG00110.TXT,False,GPS and telemetry files were matched by Lap identifier.
+111,matched,Lap111_gps.csv,2518.0,gps,Lap111.csv,29532.0,telemetry,LOG00111.TXT,False,GPS and telemetry files were matched by Lap identifier.
+112,missing_from_processed_data,,,not_available,,,not_available,LOG00112.TXT,False,No Lap ID found in GPS or telemetry processed directories.
+113,missing_from_processed_data,,,not_available,,,not_available,LOG00113.TXT,False,No Lap ID found in GPS or telemetry processed directories.
+114,missing_from_processed_data,,,not_available,,,not_available,LOG00114.TXT,False,No Lap ID found in GPS or telemetry processed directories.
+115,missing_from_processed_data,,,not_available,,,not_available,LOG00115.TXT,False,No Lap ID found in GPS or telemetry processed directories.
+116,missing_from_processed_data,,,not_available,,,not_available,LOG00116.TXT,False,No Lap ID found in GPS or telemetry processed directories.
+117,missing_from_processed_data,,,not_available,,,not_available,LOG00117.TXT,False,No Lap ID found in GPS or telemetry processed directories.
+118,missing_from_processed_data,,,not_available,,,not_available,LOG00118.TXT,False,No Lap ID found in GPS or telemetry processed directories.
+119,missing_from_processed_data,,,not_available,,,not_available,LOG00119.TXT,False,No Lap ID found in GPS or telemetry processed directories.
+120,missing_from_processed_data,,,not_available,,,not_available,LOG00120.TXT,False,No Lap ID found in GPS or telemetry processed directories.

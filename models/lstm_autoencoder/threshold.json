@@ -1,0 +1,6 @@
+{
+  "threshold": 4.820803642272949,
+  "percentile": 99,
+  "window_size": 50,
+  "stride": 25
+}
